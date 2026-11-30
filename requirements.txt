@@ -1,6 +1,8 @@
 pymupdf>=1.24
 rank-bm25>=0.2.2
-anthropic>=2.14
+groq>=0.11
+langchain-groq>=0.2
+langchain-core>=0.3
 python-dotenv>=1.0
 streamlit>=1.40
 plotly>=5.24

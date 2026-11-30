@@ -12,7 +12,7 @@ from src.metrics import load_metrics
 
 st.set_page_config(page_title="IT Annual Report Comparator", layout="wide")
 
-# Categorical slots 1 and 2 of the validated reference palette.
+
 FY_COLORS = {"FY2024-25": "#257de0", "FY2025-26": "#f47230"}
 
 SAMPLE_QUESTIONS = [

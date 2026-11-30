@@ -1,0 +1,57 @@
+{
+  "metric": "Revenue from operations (consolidated)",
+  "display_unit": "₹ crore",
+  "basis": "Consolidated Statement of Profit and Loss, Ind AS",
+  "conversion_note": "HCLTech reports in ₹ crore. Tech Mahindra and Wipro report in ₹ million; converted at 1 crore = 10 million (value / 10).",
+  "page_note": "page = PDF page number (as shown by a PDF viewer). printed_page = number printed on that page.",
+  "entries": [
+    {
+      "company": "HCLTech", "metric": "Revenue from operations", "fy": "FY2025-26",
+      "value": 130144, "unit": "₹ crore", "value_crore": 130144.0,
+      "basis": "Consolidated, Ind AS", "page": 375, "printed_page": 372,
+      "quote": "Revenue from operations 3.19 130,144 117,055",
+      "unit_quote": "All amounts in crores of ₹",
+      "verified_by": "", "verified_on": ""
+    },
+    {
+      "company": "HCLTech", "metric": "Revenue from operations", "fy": "FY2024-25",
+      "value": 117055, "unit": "₹ crore", "value_crore": 117055.0,
+      "basis": "Consolidated, Ind AS", "page": 375, "printed_page": 372,
+      "quote": "Revenue from operations 3.19 130,144 117,055",
+      "unit_quote": "All amounts in crores of ₹",
+      "verified_by": "", "verified_on": ""
+    },
+    {
+      "company": "Tech Mahindra", "metric": "Revenue from operations", "fy": "FY2025-26",
+      "value": 568154, "unit": "₹ million", "value_crore": 56815.4,
+      "basis": "Consolidated, Ind AS", "page": 555, "printed_page": 553,
+      "quote": "Revenue from Operations 50 568,154 529,883",
+      "unit_quote": "in Million except Earnings per share",
+      "verified_by": "", "verified_on": ""
+    },
+    {
+      "company": "Tech Mahindra", "metric": "Revenue from operations", "fy": "FY2024-25",
+      "value": 529883, "unit": "₹ million", "value_crore": 52988.3,
+      "basis": "Consolidated, Ind AS", "page": 555, "printed_page": 553,
+      "quote": "Revenue from Operations 50 568,154 529,883",
+      "unit_quote": "in Million except Earnings per share",
+      "verified_by": "", "verified_on": ""
+    },
+    {
+      "company": "Wipro", "metric": "Revenue from operations", "fy": "FY2025-26",
+      "value": 926240, "unit": "₹ million", "value_crore": 92624.0,
+      "basis": "Consolidated, Ind AS", "page": 284, "printed_page": 310,
+      "quote": "Revenue from operations 22 926,240 890,884",
+      "unit_quote": "in millions, except share and per share data",
+      "verified_by": "", "verified_on": ""
+    },
+    {
+      "company": "Wipro", "metric": "Revenue from operations", "fy": "FY2024-25",
+      "value": 890884, "unit": "₹ million", "value_crore": 89088.4,
+      "basis": "Consolidated, Ind AS", "page": 284, "printed_page": 310,
+      "quote": "Revenue from operations 22 926,240 890,884",
+      "unit_quote": "in millions, except share and per share data",
+      "verified_by": "", "verified_on": ""
+    }
+  ]
+}

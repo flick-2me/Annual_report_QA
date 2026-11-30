@@ -37,11 +37,12 @@ We chose it because it appears in all three reports on a defined line of an audi
 
 ## 4. Grounded Q&A (R2)
 
-**Pipeline:** question → scope check → BM25 retrieval (top 8 chunks, filtered or balanced by company) → evidence check → answer (Claude, or quoted passages without a key) → citation and number checks → answer or "Not found in the reports".
+**Pipeline:** question → scope check → BM25 retrieval (top 8 chunks, filtered or balanced by company) → evidence check → answer (Groq API using GPT-OSS-20B, or quoted passages without a key) → citation and number checks → answer or "Not found in the reports".
 
 **Chunks:** one or more per PDF page (~1,200 characters, 200 overlap), 5,299 in total. Each carries company, report, fiscal year, PDF page and a section tag.
 
-**Model:** `claude-opus-5-5` with structured JSON output `{status, answer, citation_ids}`. The prompt limits the model to the excerpts, requires numbers copied exactly with units, and asks it to return `not_found` when the excerpts don't answer. Server-side refusal fallback is enabled.
+**Model:** `openai/gpt-oss-20b` via Groq API with structured JSON output `{status, answer, citation_ids}`. The prompt limits the model to the excerpts, requires numbers copied exactly with units, and asks it to return `not_found` when the excerpts don't answer. Server-side refusal fallback is enabled.
+
 
 **Guardrails:**
 

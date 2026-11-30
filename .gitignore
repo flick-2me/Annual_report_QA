@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Source PDFs and generated index (rebuild with: python -m src.ingest)
+data/raw/
+data/chunks.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit secrets
+.streamlit/secrets.toml

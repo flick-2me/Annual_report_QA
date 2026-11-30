@@ -18,7 +18,7 @@ Out of scope: share-price prediction, investment advice, and any data from news,
 |---|---|---|---|
 | Vinay Kharb | [@Vinay-Kharb](https://github.com/Vinay-Kharb) | Data & metrics lead | Source PDFs, source register, `data/metrics.json` (verified chart values), REPORT.md |
 | Jatin | [@JatinGrewal](https://github.com/JatinGrewal) | Ingestion & retrieval | `src/ingest.py`, `src/retrieve.py`, the search index |
-| Shubhum | [@flick-2me](https://github.com/flick-2me) | LLM & guardrails | `src/qa.py`, `src/prompts.py`, `src/guardrails.py`, refusal logic |
+| Shubham | [@flick-2me](https://github.com/flick-2me) | LLM & guardrails | `src/qa.py`, `src/prompts.py`, `src/guardrails.py`, refusal logic |
 | Sahil | [@sehrawatsahil570-droid](https://github.com/sehrawatsahil570-droid) | UI, tests & docs | `app.py` (Streamlit), `tests/`, README, demo script |
 
 Everyone commits from their own GitHub account.
@@ -112,6 +112,7 @@ Results above are from quoted-passage mode (no API key), checked by `tests/test_
 | 5 | Streamlit UI (Compare chart, Ask Q&A) and 29-test suite | `8591628` |
 | 6 | Dependencies and `.env.example` switched from Anthropic to Groq (`openai/gpt-oss-20b`) | `09ee54c` |
 | 7 | REPORT.md written and updated | `9929940`, `d24219d` |
+| 8 | README team contributions filled in for all four members | `0d53669`, `8a911b5`, `2390821` |
 
 ## Failed attempts
 

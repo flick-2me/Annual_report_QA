@@ -136,7 +136,7 @@ Three sentences per member on what they built.
 
 - **Vinay Kharb:** _TBD_
 - **Jatin:** _TBD_
-- **Shubhum:** _TBD_
+- **Shubham:** Built the grounded Q&A pipeline in `src/qa.py`, which runs every question through a scope check, BM25 retrieval and an evidence check, then has a Groq-hosted model (`openai/gpt-oss-20b`, strict JSON output) answer only from the retrieved excerpts, falling back to quoted passages if no key is set or the call fails. Wrote the system prompt and message format in `src/prompts.py`, which limit the model to the tagged report excerpts, require exact numbers with units and cited excerpt ids, and define the `{status, answer, citation_ids}` reply schema. Built the guardrails in `src/guardrails.py`: it refuses investment-advice questions, requires at least 60% of the question's rarity-weighted key words in one retrieved chunk, and withholds any answer that cites a page that wasn't retrieved or contains a number not found on a cited page.
 - **Sahil:** _TBD_
 
 ## AI-assistant use
